@@ -1,17 +1,18 @@
 # Hi, I'm Aman Mittal 👋
 
-**Software Engineer | Apache Fineract Committer | GSoC 2026 Mentor**
+**Software Engineer | Apache Fineract PMC Member | Fineract 1.17.0 Release Manager | GSoC 2026 Mentor**
 
 [![Open to Work](https://img.shields.io/badge/Open%20to-Work-2ea44f?style=flat-square)](https://www.linkedin.com/in/aman-mittal-522a7733)
 
-I'm a software engineer focused on building maintainable production systems and contributing to open-source software. My work spans backend development, frontend architecture, API integrations, automated testing, and CI/CD.
+I'm a software engineer focused on building maintainable production systems and contributing to open-source software. My work spans backend development, frontend architecture, API integrations, security, automated testing, and CI/CD.
 
 I work at **CJ DARCL Logistics Ltd.** and contribute to projects in the Apache Fineract ecosystem, including the core banking platform, its consumer-facing application, and the Backoffice UI.
 
-- **Open source:** Apache Fineract committer
+- **Open source:** Apache Fineract PMC member and committer
+- **Releases:** Release manager for Apache Fineract 1.17.0
 - **Mentoring:** Google Summer of Code 2026 mentor
 - **Core technologies:** Java, Kotlin, TypeScript, JavaScript, Angular, Node.js
-- **Engineering interests:** API design, microservices, automated testing, CI/CD, and developer tooling
+- **Engineering interests:** API design, application security, microservices, automated testing, CI/CD, and developer tooling
 
 ---
 
@@ -23,22 +24,31 @@ I work at **CJ DARCL Logistics Ltd.** and contribute to projects in the Apache F
 
 Apache Fineract is an open-source platform for core banking and financial services.
 
-As an **Apache Fineract committer**, I contribute to the project with a focus on code quality, maintainability, modernization, and reliable development practices.
+As a member of the **Apache Fineract PMC**, I review and merge contributions, help steer the project, and manage the **1.17.0 release**. My own contributions focus on security, code quality, maintainability, and reliable development practices.
 
 **Areas of contribution**
+- Release management: signed source and binary distributions, SBOMs, and ASF Trusted Releases
+- Authentication and authorization: OAuth2, two-factor authentication, and Spring Security filter chains
+- Security policy and documentation across the Fineract repositories
 - Java modernization and deprecated API removal
-- Static analysis improvements and code quality
-- Kafka and container-related improvements
-- Code consistency and maintainability
-- Build quality and development workflows
+- Static analysis, code quality, and maintainability
+- Kafka, container, and build workflow improvements
+- Code review for community pull requests
 
 **Selected contributions**
+- [`FINERACT-3306`](https://github.com/apache/fineract/pull/6961) — Fix the OAuth2 filter chain when two-factor authentication is enabled
+- [`FINERACT-2968`](https://github.com/apache/fineract/pull/6935) — Share API request matcher rules across security filter chains
+- [`FINERACT-3337`](https://github.com/apache/fineract/pull/7070) — Consolidate `orderBy` and `sortOrder` handling for paged read endpoints
+- [`FINERACT-3338`](https://github.com/apache/fineract/pull/7071) — Refactor report output file naming and template rendering
+- [`FINERACT-3339`](https://github.com/apache/fineract/pull/7072) — Load child entities through their parent in several services
+- [`FINERACT-3340`](https://github.com/apache/fineract/pull/7073) — Refine role, user, tenant OIDC configuration and password reset handling
+- [`FINERACT-3341`](https://github.com/apache/fineract/pull/7074) — Refine webhook client, external service properties, S3 keys and Kafka consumer configuration
 - `FINERACT-2326` — Java 21 refactoring
 - `FINERACT-2346` — SonarQube fixes and refactoring
 - `FINERACT-2402` — Kafka Docker image improvements
 - `FINERACT-2421` — Deprecated code removal
 
-Explore [Apache Fineract](https://github.com/apache/fineract).
+Explore [Apache Fineract](https://github.com/apache/fineract) and [my pull requests](https://github.com/apache/fineract/pulls?q=is%3Apr+author%3AAman-Mittal).
 
 ### Fineract Consumer-Facing
 
@@ -71,10 +81,17 @@ Contributing to the Angular-based Backoffice UI, focusing on frontend architectu
 
 **Areas of contribution**
 - Angular and Ionic application development
+- Loan workflows, including schedule previews before submission
 - OpenAPI-driven API integration and code generation
 - Adapter boundaries that isolate third-party dependencies
 - Playwright end-to-end testing, including role-based access scenarios
 - CI improvements, accessibility, and maintainable frontend architecture
+
+**Selected pull requests**
+- [Payoff schedule preview, asset owner loan attributes, and a Fineract spec resync](https://github.com/apache/fineract-backoffice-ui/pull/953)
+- [Show the schedule a loan application produces before it is submitted](https://github.com/apache/fineract-backoffice-ui/pull/898)
+- [Carry the officer, purpose, fund, savings linkage and charges on a loan application](https://github.com/apache/fineract-backoffice-ui/pull/897)
+- [Fix the real-Fineract end-to-end shards](https://github.com/apache/fineract-backoffice-ui/pull/895)
 
 Explore the [Fineract Backoffice UI repository](https://github.com/apache/fineract-backoffice-ui) and [my pull requests](https://github.com/apache/fineract-backoffice-ui/pulls?q=is%3Apr+author%3AAman-Mittal).
 
@@ -108,6 +125,7 @@ Learn more about [Apache Fineract's GSoC 2026 program](https://cwiki.apache.org/
 ### Backend and APIs
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
 ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
@@ -120,6 +138,7 @@ Learn more about [Apache Fineract's GSoC 2026 program](https://cwiki.apache.org/
 
 ### Databases and Search
 
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
 
@@ -130,12 +149,14 @@ Learn more about [Apache Fineract's GSoC 2026 program](https://cwiki.apache.org/
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
 
 ### Testing and Code Quality
 
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
+![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=flat-square&logo=cucumber&logoColor=white)
 ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white)
 
 ---
@@ -161,6 +182,7 @@ Working on production software and enterprise logistics systems, including backe
 - **Maintainability over cleverness** — prefer clear abstractions and explicit boundaries.
 - **Small, reviewable changes** — keep pull requests focused and easier to validate.
 - **Testing as part of development** — protect behavior and make refactoring safer.
+- **Secure by default** — keep security checks in the build so fixed problems stay fixed.
 - **Resilience to change** — isolate third-party dependencies and minimize coupling.
 - **Production-minded engineering** — consider observability, failure modes, and operational constraints.
 - **Open collaboration** — value constructive reviews, transparent decisions, and community standards.
