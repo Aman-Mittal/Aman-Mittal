@@ -1,6 +1,6 @@
 # Hi, I'm Aman Mittal 👋
 
-**Software Engineer | Apache Fineract PMC Member | Fineract 1.17.0 Release Manager | GSoC 2026 Mentor**
+**Software Engineer | Apache Fineract PMC Member | GSoC 2026 Mentor**
 
 [![Open to Work](https://img.shields.io/badge/Open%20to-Work-2ea44f?style=flat-square)](https://www.linkedin.com/in/aman-mittal-522a7733)
 
@@ -9,7 +9,6 @@ I'm a software engineer focused on building maintainable production systems and 
 I work at **CJ DARCL Logistics Ltd.** and contribute to projects in the Apache Fineract ecosystem, including the core banking platform, its consumer-facing application, and the Backoffice UI.
 
 - **Open source:** Apache Fineract PMC member and committer
-- **Releases:** Release manager for Apache Fineract 1.17.0
 - **Mentoring:** Google Summer of Code 2026 mentor
 - **Core technologies:** Java, Kotlin, TypeScript, JavaScript, Angular, Node.js
 - **Engineering interests:** API design, application security, microservices, automated testing, CI/CD, and developer tooling
@@ -24,10 +23,9 @@ I work at **CJ DARCL Logistics Ltd.** and contribute to projects in the Apache F
 
 Apache Fineract is an open-source platform for core banking and financial services.
 
-As a member of the **Apache Fineract PMC**, I review and merge contributions, help steer the project, and manage the **1.17.0 release**. My own contributions focus on security, code quality, maintainability, and reliable development practices.
+As a member of the **Apache Fineract PMC**, I review and merge contributions and help steer the project. My own contributions focus on security, code quality, maintainability, and reliable development practices.
 
 **Areas of contribution**
-- Release management: signed source and binary distributions, SBOMs, and ASF Trusted Releases
 - Authentication and authorization: OAuth2, two-factor authentication, and Spring Security filter chains
 - Security policy and documentation across the Fineract repositories
 - Java modernization and deprecated API removal
